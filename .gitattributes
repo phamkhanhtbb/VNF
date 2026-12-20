@@ -1,0 +1,5 @@
+*.pth binary
+*.json -text
+*.csv -text
+*.py -text
+*.txt -text
