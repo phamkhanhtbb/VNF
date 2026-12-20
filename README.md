@@ -45,11 +45,14 @@ python check_weights.py
 py -3.12 -m venv .cpu
 .\.cpu\Scripts\python.exe -m pip install -r requirements.txt
 .\.cpu\Scripts\python.exe demo.py --load 30000 --seed 42
+.\.cpu\Scripts\python.exe check_latency.py
 ```
 
 Ví dụ CPU cho P99 SFC-3 khoảng 14,675 ms với RL và 15,003 ms với C2. Một lượt chỉ kiểm tra luồng chạy.
 
 ## Đối chiếu báo cáo
+
+[Xem từng tập tải và kết quả theo seed](report/4-3.md). Chạy [check_latency.py](check_latency.py) với NumPy để tính lại hai khoảng tin cậy của RL so với C2 trong Bảng 5.2 mà không cần huấn luyện.
 
 | Nội dung | Tệp |
 |---|---|
