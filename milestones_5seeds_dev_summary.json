@@ -1,0 +1,26 @@
+{
+  "50k": {
+    "sfc3_p99_mean": 15.78,
+    "overall_p95_mean": 25.5,
+    "overall_p99_mean": 27.72,
+    "res_cost_mean": 244.25,
+    "unused_cpu_mean": 8.36,
+    "total_sla_violations_across_5pols": 0
+  },
+  "200k": {
+    "sfc3_p99_mean": 15.75,
+    "overall_p95_mean": 25.41,
+    "overall_p99_mean": 27.62,
+    "res_cost_mean": 245.45,
+    "unused_cpu_mean": 8.41,
+    "total_sla_violations_across_5pols": 15
+  },
+  "500k": {
+    "sfc3_p99_mean": 14.51,
+    "overall_p95_mean": 20.86,
+    "overall_p99_mean": 22.59,
+    "res_cost_mean": 253.32,
+    "unused_cpu_mean": 8.73,
+    "total_sla_violations_across_5pols": 0
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "ExpBv2_lr1.5_seed123_500k.pth": {
+    "size_bytes": 965262,
+    "sha256": "4ea0720303526d10b65b52bf46aad6da8f0da5f111711d241ca564764dfcdd31"
+  },
+  "ExpBv2_lr1.5_seed42_500k.pth": {
+    "size_bytes": 965242,
+    "sha256": "e5eacfa230353fd1fc0fdb4e003a9c87ba9269903e752fd5cce51f8035597098"
+  },
+  "ExpBv2_lr1.5_seed456_500k.pth": {
+    "size_bytes": 965262,
+    "sha256": "f02264a102a5ff525f657b6d70149fd206c68be2ec4110bd8305461ebda5a319"
+  },
+  "ExpBv2_lr1.5_seed789_500k.pth": {
+    "size_bytes": 965262,
+    "sha256": "8f395325a790c65f0224bbc3006f10733305e749333cf9eeec02a5494ba4daa8"
+  },
+  "ExpBv2_lr1.5_seed999_500k.pth": {
+    "size_bytes": 965262,
+    "sha256": "ddf37103294d29a1dbb299368d5bbd105c4e99dcd90bbfcbd1cf24fc6a02bf90"
+  },
+  "compute_remediated_holm_stats.py": {
+    "size_bytes": 3986,
+    "sha256": "363007d36af58379de25d440b4b1f0113f5f69787f27049d97a532bec95e8340"
+  },
+  "dynamic_heuristic_controller.py": {
+    "size_bytes": 5587,
+    "sha256": "8b775d0789da8ad85bed0a0b3cec775ce6d3ae943f8ba41d50e4f18e4e01b268"
+  },
+  "final_confirmatory_500k_results.json": {
+    "size_bytes": 2034,
+    "sha256": "2a24feb2078d22e7060ffc5162b48b3035f9f8acad28a7d4de48a52d608b58ac"
+  },
+  "final_research_report_b_v2.md": {
+    "size_bytes": 10186,
+    "sha256": "3a5e578f3256dac5ed0d1e0af4c3addc72699b1e8aea6f8453e774de81bc3ef1"
+  },
+  "heuristic_threshold_sweep_dev_results.json": {
+    "size_bytes": 3018,
+    "sha256": "af5b8d67f02c0bbd11f50ec90e07be13d3526fd57405d8eaac15625939c81b29"
+  },
+  "nfv_env.py": {
+    "size_bytes": 30297,
+    "sha256": "3e31b50b6d1ae4c99a6e07e7ca8ec71e94b7b2ae53fe3985442794b2673565c3"
+  },
+  "per_seed_detailed_analysis.json": {
+    "size_bytes": 2666,
+    "sha256": "e91827de545e9e07995ca4bf848dfac667ae8e2d391434fa0af69e120a8f3280"
+  },
+  "remediated_confirmatory_30k_results.json": {
+    "size_bytes": 1761,
+    "sha256": "6fff24dd2b8fd371219a9a58552a9333a9503c913ba3f3a56191344fa5db2272"
+  },
+  "remediated_holm_audited_table.json": {
+    "size_bytes": 1562,
+    "sha256": "363b982cc044d7ce8117f7fe1875200dbca4e6236ce3cbd6f1b86dc95e04dfd7"
+  },
+  "test_standardized_heuristic.py": {
+    "size_bytes": 9111,
+    "sha256": "d78919cdea07a702dd3c6b5259b45aec0fb64f47ae56b746707ad3d513c13b21"
+  }
+}

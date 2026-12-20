@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+*.err
+*.zip
+.venv/
+.cuda/
+*.pyc
+.env
